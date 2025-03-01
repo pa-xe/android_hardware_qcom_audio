@@ -76,8 +76,8 @@ cc_library_shared {
     include_dirs: [
         "external/tinyalsa/include",
         "external/tinycompress/include",
-        "hardware/qcom-caf/sm8350/audio/hal",
-        "hardware/qcom-caf/sm8350/audio/hal/audio_extn",
+        "vendor/qcom/opensource/audio-hal/primary-hal/hal",
+        "vendor/qcom/opensource/audio-hal/primary-hal/hal/audio_extn",
         "system/media/audio_route/include",
         "system/media/audio_utils/include",
     ],
